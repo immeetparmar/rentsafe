@@ -1,0 +1,26 @@
+# Python bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Environment variables / secrets
+.env
+db.sqlite3
+mysecretkey.txt
+
+# Virtual Environment
+venv/
+env/
+ENV/
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# --- JSON 'Database' Logic ---
+# Option 1: Ignore the data file so your personal test reviews stay private
+# data/listings.json
+
+# Option 2: Keep the folder but ignore the content (Except a template)
+# data/*
+# !data/listings_template.json

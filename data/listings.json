@@ -1,0 +1,17 @@
+[
+    {
+        "id": 1,
+        "landlord": "Test Properties LLC",
+        "address": "456 College Ave",
+        "rent": "1200",
+        "categories": {
+            "cleanliness": 5,
+            "responsiveness": 2,
+            "value": 3,
+            "neighborhood": 4
+        },
+        "overall_rating": 3.5,
+        "warning": "Test Properties LLC is somewhat clean but the landlord is very slow to respond to maintenance requests. The value is average and the neighborhood is great.",
+        "date": "2026-02-27"
+    }
+]
