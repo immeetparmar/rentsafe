@@ -120,7 +120,13 @@ def create_warning(request):
 def delete_warning(request, warning_id):
     if request.method == 'POST':
         reviews = load_data()
-        reviews = [r for r in reviews if r.get('id') != warning_id]
+        reviews = [r for r in reviews if str(r.get('id', '')) != str(warning_id)]
         save_data(reviews)
         return redirect('home')
     return HttpResponseBadRequest("Invalid request")
+
+def about(request):
+    return render(request, 'housing_app/about.html')
+
+def resources(request):
+    return render(request, 'housing_app/resources.html')

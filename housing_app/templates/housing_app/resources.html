@@ -1,0 +1,52 @@
+{% extends "housing_app/base.html" %}
+
+{% block content %}
+<div class="glass-card p-5 mt-4">
+    <h1 class="display-4 fw-bold mb-4">Tenant Resources</h1>
+    <p class="lead text-muted mb-4">Know your rights and find the help you need.</p>
+
+    <div class="row mt-5">
+        <div class="col-md-4 mb-4">
+            <div class="card h-100 border-0 shadow-sm p-3">
+                <div class="card-body">
+                    <h5 class="card-title fw-bold text-primary mb-3">Know Your Rights</h5>
+                    <p class="card-text text-muted">Familiarize yourself with local tenant laws. Landlords generally
+                        must provide habitable living conditions and cannot evict you without proper legal notice.</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-4 mb-4">
+            <div class="card h-100 border-0 shadow-sm p-3">
+                <div class="card-body">
+                    <h5 class="card-title fw-bold text-primary mb-3">Legal Aid</h5>
+                    <p class="card-text text-muted">If you're facing eviction or severe disputes with your landlord,
+                        many university student legal services or local non-profits offer free legal advice for tenants.
+                    </p>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-4 mb-4">
+            <div class="card h-100 border-0 shadow-sm p-3">
+                <div class="card-body">
+                    <h5 class="card-title fw-bold text-primary mb-3">Reviewing a Lease</h5>
+                    <p class="card-text text-muted">Never rush to sign a lease. Read every clause carefully, especially
+                        sections regarding security deposits, maintenance responsibilities, and early termination fees.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="alert alert-info mt-4" role="alert">
+        <h4 class="alert-heading fw-bold">Emergency Maintenance?</h4>
+        <p>If you have an emergency like a burst pipe, no heat in winter, or a gas leak, contact your landlord
+            immediately. If they do not respond to an emergency that threatens your health or safety, you may have the
+            right to contact local code enforcement or emergency services.</p>
+        <hr>
+        <p class="mb-0">Always document interactions with your landlord in writing (emails/texts) to keep a clear record
+            of your requests.</p>
+    </div>
+</div>
+{% endblock %}

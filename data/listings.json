@@ -1,47 +1,77 @@
 [
     {
         "id": 1,
-        "landlord": "Test Properties LLC",
-        "address": "456 College Ave",
-        "rent": "1200",
+        "landlord": "Apex Student Living",
+        "address": "1200 University Blvd",
+        "rent": 1850,
         "categories": {
-            "cleanliness": 5,
-            "responsiveness": 2,
+            "cleanliness": 4,
+            "responsiveness": 5,
             "value": 3,
             "neighborhood": 4
         },
-        "overall_rating": 3.5,
-        "warning": "Test Properties LLC is somewhat clean but the landlord is very slow to respond to maintenance requests. The value is average and the neighborhood is great.",
-        "date": "2026-02-27"
+        "overall_rating": 4.0,
+        "warning": "Great location and very responsive management. The rent is a bit high for what you get, but it's safe and close to campus. No major red flags.",
+        "date": "2026-01-15"
     },
     {
         "id": 2,
-        "landlord": "hdllo Properties LLC",
-        "address": "456 College Ave",
-        "rent": "4545",
-        "categories": {
-            "cleanliness": 5,
-            "responsiveness": 5,
-            "value": 5,
-            "neighborhood": 5
-        },
-        "overall_rating": 5.0,
-        "warning": "Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it to make a type specimen book.",
-        "date": "2026-02-27"
-    },
-    {
-        "id": 3,
-        "landlord": "gsv",
-        "address": "yhsguh",
-        "rent": "684",
+        "landlord": "Smith Properties LLC",
+        "address": "45 Maple Street Apt B",
+        "rent": 950,
         "categories": {
             "cleanliness": 1,
             "responsiveness": 1,
-            "value": 1,
+            "value": 2,
+            "neighborhood": 2
+        },
+        "overall_rating": 1.5,
+        "warning": "AVOID AT ALL COSTS. The apartment was given to us dirty, there's a serious mold problem in the bathroom, and the landlord completely ignores all maintenance requests. They also try to keep your whole deposit for pre-existing damages.",
+        "date": "2026-02-02"
+    },
+    {
+        "id": 3,
+        "landlord": "Campus Edge Apartments",
+        "address": "800 College Ave",
+        "rent": 1400,
+        "categories": {
+            "cleanliness": 3,
+            "responsiveness": 2,
+            "value": 4,
+            "neighborhood": 3
+        },
+        "overall_rating": 3.0,
+        "warning": "It's decent for the price. The walls are paper thin so you hear everything your neighbors do. Maintenance is hit or miss - sometimes they come right away, sometimes it takes weeks.",
+        "date": "2026-02-20"
+    },
+    {
+        "id": 4,
+        "landlord": "Downtown Lofts Management",
+        "address": "250 Main St",
+        "rent": 2100,
+        "categories": {
+            "cleanliness": 5,
+            "responsiveness": 5,
+            "value": 3,
+            "neighborhood": 5
+        },
+        "overall_rating": 4.5,
+        "warning": "Beautiful apartments and the building manager is fantastic. Very clean and safe area. Only downside is the premium price tag.",
+        "date": "2026-02-25"
+    },
+    {
+        "id": 5,
+        "landlord": "Varsity Townhomes",
+        "address": "77 Stadium Drive",
+        "rent": 800,
+        "categories": {
+            "cleanliness": 2,
+            "responsiveness": 1,
+            "value": 3,
             "neighborhood": 1
         },
-        "overall_rating": 1.0,
-        "warning": "sdfgbfhngmjhngbhfvdcsaxz",
-        "date": "2026-02-27"
+        "overall_rating": 1.8,
+        "warning": "Car was broken into twice in the parking lot. Landlord promised security cameras but never installed them. AC breaks constantly in the summer. Don't rent here if you value your safety and sanity.",
+        "date": "2025-11-10"
     }
 ]
